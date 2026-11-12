@@ -1,0 +1,4 @@
+SpeedyAutoLoot v2.0.33
+
+- Added TSM Destroy workaround to address an issue TSM has still not fixed if any fast
+  loot addon is used.

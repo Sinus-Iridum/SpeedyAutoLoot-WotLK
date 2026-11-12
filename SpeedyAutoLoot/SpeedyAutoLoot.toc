@@ -1,0 +1,17 @@
+## X-GitHub-Repository: https://github.com/Sinus-Iridum/SpeedyAutoLoot-WotLK
+## X-GitHub: https://github.com/Sinus-Iridum
+## Interface: 30300
+## Title: |cffEEE4AESpeedy AutoLoot|r
+## Notes: |cff58C6FALoot at ludicrous speed!|r|n|n|cffFFC700Slash command: /sal, /speedyautoloot|r
+## Author: Yuyuli
+## Version: 2.0.41
+## SavedVariables: SpeedyAutoLootDB
+## X-Fork-Version: 1.00.002
+## X-SpeedyAutoLootBuild: WotLK 3.3.5a v1.00.002
+## X-Fork-Author: Sinus_Iridum
+## X-Maintainer: Sinus_Iridum
+## X-Original-Version: 2.0.41
+## X-Original-Author: Yuyuli
+## X-Original-Interface: 90002
+
+SpeedyAutoLoot.lua

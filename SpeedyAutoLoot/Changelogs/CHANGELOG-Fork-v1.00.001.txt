@@ -1,0 +1,3 @@
+SpeedyAutoLoot v1.00.001
+
+- Fixed Shift reversing the auto-loot setting, in both directions.

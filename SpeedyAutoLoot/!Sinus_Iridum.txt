@@ -1,0 +1,46 @@
+SpeedyAutoLoot for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/SpeedyAutoLoot-WotLK
+
+v1.00.002
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.00.001
+- Fixed Shift reversing the auto-loot setting, in both directions.
+
+v1.00.000
+- Replaced unsupported GetLootSlotType() with native Wrath LootSlotIsItem().
+- Corrected the 3.3.5a GetLootSlotInfo() return ordering instead of merely hiding the
+  original error.
+- Removed unsupported LOOT_READY.
+
+v2.0.41
+- Fix a small stealthy bracket mistake.
+
+v2.0.40
+- Fix C_Var missing from classic.
+
+v2.0.39
+- Release details unavailable.
+
+v2.0.38
+- Release details unavailable.
+
+v2.0.37
+- Release details unavailable.
+
+v2.0.36
+- Classic toc bump.
+
+v2.0.35
+- Actual Shadowlands toc bump, oops.
+
+v2.0.34
+- Release details unavailable.
+
+v2.0.33
+- Added TSM Destroy workaround to address an issue TSM has still not fixed if any fast
+  loot addon is used.
+

@@ -1,0 +1,3 @@
+SpeedyAutoLoot v2.0.35
+
+- Actual Shadowlands toc bump, oops.

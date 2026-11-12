@@ -1,0 +1,6 @@
+SpeedyAutoLoot v1.00.000
+
+- Replaced unsupported GetLootSlotType() with native Wrath LootSlotIsItem().
+- Corrected the 3.3.5a GetLootSlotInfo() return ordering instead of merely hiding the
+  original error.
+- Removed unsupported LOOT_READY.
